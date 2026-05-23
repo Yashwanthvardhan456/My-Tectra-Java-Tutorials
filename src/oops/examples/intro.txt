@@ -1,0 +1,40 @@
+OOPS(Object Oriented Programming Language)
+
+OOPS Principles:
+
+   1. Encapsulation
+
+   2. Inheritance
+
+   3. Polymorphism
+
+   4. Abstraction
+
+
+
+What is Encapsulation?
+
+Encapsulation means wrapping data and methods into a single unit.
+
+    * variables must have the private
+
+    * we have getter and setter methods and those have the public scope
+
+
+
+ What is Inheritance?
+
+  Allows one class to acquire properties of another class
+
+  we have to use the extends keyword
+
+  Inheritance Types:
+
+    1) Single Inheritance  (one parent --> one child)
+
+    2) Multilevel Inheritance  (GParent --> parent --> child)
+
+    3) Hierarchical Inheritance (one parent --> two kids (kid a and kid b)
+
+
+    extends (class to class)
